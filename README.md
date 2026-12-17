@@ -1,7 +1,7 @@
 ## Projects
 
 - **[Stop](https://github.com/nijaru/stop)** — Responsive terminal system monitor for Linux and macOS.
-- **[Sy](https://github.com/nijaru/sy)** — One-way file sync with delta transfers over SSH and BLAKE3 verification.
+- **[Sy](https://github.com/nijaru/sy)** — File synchronization with delta transfers over SSH and BLAKE3 verification.
 - **[Ion](https://github.com/nijaru/ion)** — Terminal coding agent and embeddable Rust runtime with persistent, forkable sessions.
 - **[Vero](https://github.com/nijaru/vero)** — Experimental programming language and native compiler with ownership checking and lifetime inference.
 - **[Ribn](https://github.com/nijaru/ribn)** — Experimental Rust inference engine for Gemma 4 on CUDA and Metal, and Qwen4 on CUDA.

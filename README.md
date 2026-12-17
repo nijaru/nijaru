@@ -9,7 +9,3 @@
 - **[Brutli](https://github.com/nijaru/brutli)** — Experimental Brotli encoder and decoder written in Rust.
 - **[Chassis](https://github.com/nijaru/chassis)** — Rust audio SDK for building effects and instruments with CLAP plug-in support.
 - **Pi extensions** — [Background subagents](https://github.com/nijaru/pi-subagents), [agent-controlled compaction](https://github.com/nijaru/pi-compactor), and [web search](https://github.com/nijaru/pi-search).
-
-## Contact
-
-[Website](https://nijaru.com) · [LinkedIn](https://linkedin.com/in/nick-russo) · [Email](mailto:nijaru7@gmail.com)

@@ -1,21 +1,14 @@
-## Pi extensions
+## Projects
 
-[Background subagents](https://github.com/nijaru/pi-subagents) · [Agent-controlled compaction](https://github.com/nijaru/pi-compactor) · [Web fetch and search](https://github.com/nijaru/pi-search)
-
-## In development
-
-- **[Ion](https://github.com/nijaru/ion)** — A terminal coding agent with a Rust SDK.
-- **Vero** *(private)* — A systems programming language and compiler built on MLIR/LLVM.
-- **[Ribn](https://github.com/nijaru/ribn)** — A model inference and serving engine with a native Rust API.
-- **[OmenDB](https://github.com/omendb/omendb)** — A relational database server with PostgreSQL client support and a Rust API.
-- **[Chassis](https://github.com/nijaru/chassis)** — A framework for making audio software in Rust.
-- **[Brutli](https://github.com/nijaru/brutli)** — A from-scratch Brotli encoder and decoder in Rust.
-
-## Other projects
-
-- **[brotli](https://github.com/nijaru/brotli)** — A modern, pure-Go Brotli library with streaming, block, and iterator APIs.
-- **[go-clob-client](https://github.com/nijaru/go-clob-client)** — An unofficial Go SDK for Polymarket’s trading and market-data APIs.
-- **[Stop](https://github.com/nijaru/stop)** — A command-line process monitor for macOS and Linux, with process trees and port lookups.
+- **[Stop](https://github.com/nijaru/stop)** — Responsive terminal system monitor for Linux and macOS.
+- **[Sy](https://github.com/nijaru/sy)** — One-way file sync with delta transfers over SSH and BLAKE3 verification.
+- **[Ion](https://github.com/nijaru/ion)** — Terminal coding agent and embeddable Rust runtime with persistent, forkable sessions.
+- **[Vero](https://github.com/nijaru/vero)** — Experimental programming language and native compiler with ownership checking and lifetime inference.
+- **[Ribn](https://github.com/nijaru/ribn)** — Experimental Rust inference engine for Gemma 4 on CUDA and Metal, and Qwen4 on CUDA.
+- **[brotli](https://github.com/nijaru/brotli)** — Pure-Go Brotli compression and decompression, forked from [andybalholm/brotli](https://github.com/andybalholm/brotli).
+- **[Brutli](https://github.com/nijaru/brutli)** — Experimental Brotli encoder and decoder written in Rust.
+- **[Chassis](https://github.com/nijaru/chassis)** — Rust audio SDK for building effects and instruments with CLAP plug-in support.
+- **Pi extensions** — [Background subagents](https://github.com/nijaru/pi-subagents), [agent-controlled compaction](https://github.com/nijaru/pi-compactor), and [web search](https://github.com/nijaru/pi-search).
 
 ## Contact
 

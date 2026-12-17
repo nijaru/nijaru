@@ -8,4 +8,6 @@
 - **[brotli](https://github.com/nijaru/brotli)** — Pure-Go Brotli compression and decompression, forked from [andybalholm/brotli](https://github.com/andybalholm/brotli).
 - **[Brutli](https://github.com/nijaru/brutli)** — Experimental Brotli encoder and decoder written in Rust.
 - **[Chassis](https://github.com/nijaru/chassis)** — Rust audio SDK for building effects and instruments with CLAP plug-in support.
-- **Pi extensions** — [Background subagents](https://github.com/nijaru/pi-subagents), [agent-controlled compaction](https://github.com/nijaru/pi-compactor), and [web search](https://github.com/nijaru/pi-search).
+- **[pi-subagents](https://github.com/nijaru/pi-subagents)** — Run tasks in separate Pi sessions and collect reports in the parent session.
+- **[pi-compactor](https://github.com/nijaru/pi-compactor)** — Let Pi choose when to summarize its conversation to free up context.
+- **[pi-search](https://github.com/nijaru/pi-search)** — Search the web and fetch page content from Pi.

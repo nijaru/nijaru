@@ -8,6 +8,15 @@
 - **[brotli](https://github.com/nijaru/brotli)** — Pure-Go Brotli compression and decompression, forked from [andybalholm/brotli](https://github.com/andybalholm/brotli).
 - **[Brutli](https://github.com/nijaru/brutli)** — Experimental Brotli encoder and decoder written in Rust.
 - **[Chassis](https://github.com/nijaru/chassis)** — Rust audio SDK for building effects and instruments with CLAP plug-in support.
-- **[pi-subagents](https://github.com/nijaru/pi-subagents)** — Run tasks in separate Pi sessions and collect reports in the parent session.
-- **[pi-compactor](https://github.com/nijaru/pi-compactor)** — Let Pi choose when to summarize its conversation to free up context.
-- **[pi-search](https://github.com/nijaru/pi-search)** — Search the web and fetch page content from Pi.
+
+## Pi extensions
+
+- **[pi-subagents](https://github.com/nijaru/pi-subagents)** — Foreground and background task delegation.
+- **[pi-search](https://github.com/nijaru/pi-search)** — Web search, fetching and research.
+- **[pi-compactor](https://github.com/nijaru/pi-compactor)** — Agent-controlled context compaction.
+- **[pi-provider-compaction](https://github.com/nijaru/pi-provider-compaction)** — Provider-native context compaction.
+- **[pi-tool-summaries](https://github.com/nijaru/pi-tool-summaries)** — Compact tool activity summaries.
+- **[pi-fast-mode](https://github.com/nijaru/pi-fast-mode)** — Codex fast mode.
+- **[pi-usage](https://github.com/nijaru/pi-usage)** — Codex subscription usage and limits.
+- **[pi-tps](https://github.com/nijaru/pi-tps)** — Token throughput and latency statistics.
+- **[pi-peak-hours](https://github.com/nijaru/pi-peak-hours)** — Time-of-day pricing and peak status.

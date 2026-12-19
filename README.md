@@ -7,7 +7,7 @@
 - **[Stop](https://github.com/nijaru/stop)** — Responsive terminal system monitor for Linux and macOS.
 - **[brotli](https://github.com/nijaru/brotli)** — Pure Go Brotli library for byte slices and streams, derived from [andybalholm/brotli](https://github.com/andybalholm/brotli).
 - **[Brutli](https://github.com/nijaru/brutli)** — Brotli compression and decompression in Rust with no runtime dependencies.
-- **[Chassis](https://github.com/nijaru/chassis)** — Rust audio framework for signal processing, audio analysis and plug-in development.
+- **[Chassis](https://github.com/nijaru/chassis)** — Rust framework for signal processing, audio analysis and plug-in development.
 
 ## Pi extensions
 

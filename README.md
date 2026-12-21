@@ -3,7 +3,7 @@
 - **[Ion](https://github.com/nijaru/ion)** — Local-first coding agent with persistent, forkable sessions and an embeddable Rust runtime.
 - **[Ribn](https://github.com/nijaru/ribn)** — GPU inference engine for CUDA and Metal, with a portable Rust tensor framework in development.
 - **[Vero](https://github.com/nijaru/vero)** — General-purpose programming language with a native compiler built on MLIR and LLVM.
-- **[Cue](https://github.com/nijaru/cue)** — On-device dictation for Apple Silicon Macs, with a menu bar app and CLI.
+- **[Cue](https://github.com/nijaru/cue)** — On-device dictation for Apple Silicon Macs.
 - **[Sy](https://github.com/nijaru/sy)** — File synchronization with delta transfers over SSH and BLAKE3 verification.
 - **[Stop](https://github.com/nijaru/stop)** — Responsive terminal system monitor for Linux and macOS.
 - **[brotli](https://github.com/nijaru/brotli)** — Pure Go Brotli library for byte slices and streams.

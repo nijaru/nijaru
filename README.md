@@ -5,9 +5,9 @@
 - **[Vero](https://github.com/nijaru/vero)** — General-purpose programming language with a native compiler built on MLIR and LLVM.
 - **[Sy](https://github.com/nijaru/sy)** — File synchronization with delta transfers over SSH and BLAKE3 verification.
 - **[Stop](https://github.com/nijaru/stop)** — Responsive terminal system monitor for Linux and macOS.
-- **[brotli](https://github.com/nijaru/brotli)** — Pure Go Brotli library for byte slices and streams, derived from [andybalholm/brotli](https://github.com/andybalholm/brotli).
+- **[brotli](https://github.com/nijaru/brotli)** — Pure Go Brotli library for byte slices and streams.
 - **[Brutli](https://github.com/nijaru/brutli)** — Brotli compression and decompression in Rust with no runtime dependencies.
-- **[Chassis](https://github.com/nijaru/chassis)** — Rust framework for signal processing, audio analysis and plug-in development.
+- **[Chassis](https://github.com/nijaru/chassis)** — Rust SDK for real-time and offline audio processing with CLAP plug-in export.
 
 ## Pi extensions
 
